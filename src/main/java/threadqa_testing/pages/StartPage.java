@@ -13,7 +13,7 @@ public class StartPage extends BasePage {
         super(driver);
     }
 
-    @FindBy(xpath = "//button[text()=\"Начать бесплатно\"]")
+    @FindBy(xpath = "//a[text()=\"Войти\"]")
     private WebElement loginButton;
 
     @FindBy(xpath = "//input[@id=\"login-email\"]")

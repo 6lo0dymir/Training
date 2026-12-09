@@ -1,7 +1,6 @@
 package tests;
 
 import base.BaseTest;
-import com.beust.ah.*;
 import io.qameta.allure.*;
 import org.openqa.selenium.support.ui.*;
 import org.testng.*;
