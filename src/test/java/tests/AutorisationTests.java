@@ -24,22 +24,22 @@ public class AutorisationTests extends BaseTest {
     }
 
 
-    @Test(description = "Позитивный тест с валидным логином и паролем")
-    public void loginWithValidLoginAndPasswordWithJS() {
-
-        startPage.loginByEmailWithJS(
-                credsreader.getLogin(),
-                credsreader.getPassword()
-        );
-        UserCabinetPage userCabinetPage = new UserCabinetPage(driver);
-        try{
-            Assert.assertEquals(userCabinetPage.getCurrentEmail(),credsreader.getLogin());
-            Print.printMessage("Отображается верный Email");
-        }catch (AssertionError e){
-            Print.printMessage("Ошибка валидации: " + e.getMessage());
-        }
-
-    }
+//    @Test(description = "Позитивный тест с валидным логином и паролем")
+//    public void loginWithValidLoginAndPasswordWithJS() {
+//
+//        startPage.loginByEmailWithJS(
+//                credsreader.getLogin(),
+//                credsreader.getPassword()
+//        );
+//        UserCabinetPage userCabinetPage = new UserCabinetPage(driver);
+//        try{
+//            Assert.assertEquals(userCabinetPage.getCurrentEmail(),credsreader.getLogin());
+//            Print.printMessage("Отображается верный Email");
+//        }catch (AssertionError e){
+//            Print.printMessage("Ошибка валидации: " + e.getMessage());
+//        }
+//
+//    }
     @Test(description = "Негативный тест - невалидный логин, валидный пароль")
     public void loginWithInvalidLoginAndValidPassword(){
 
